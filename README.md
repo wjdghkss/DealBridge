@@ -125,7 +125,8 @@ DealBridge는 기업 간 거래처를 탐색하고 직접 소통할 수 있도�
     
 🗄️ 7. ERD
 
-    [전체 프로젝트 ERD 이미지 삽입]
+    <img width="1256" height="887" alt="계정ERD" src="https://github.com/user-attachments/assets/4b265572-f011-4b5b-97ff-a6bd451eeb14" />
+    <img width="1242" height="872" alt="업체ERD" src="https://github.com/user-attachments/assets/27df0666-5238-4930-8089-92cc52d02975" />
     주요 데이터 관계
     관계	설명
     Category 1:N Item	카테고리별 표준 품목 관리
