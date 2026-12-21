@@ -1,0 +1,72 @@
+HELP.md
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Frontend ###
+frontend/node_modules/
+frontend/dist/
+
+### Environment Variables ###
+.env
+.env.local
+.env.*.local
+
+### Database & API Settings ###
+src/main/resources/application.properties
+src/main/resources/application-local.properties
+
+### Chat Upload Files ###
+uploads/
+
+### Mac OS ###
+.DS_Store
+
+### Logs ###
+*.log
+
+### Java Practice Files ###
+frontend/src/bank/
+frontend/src/com/
+frontend/src/company/
+frontend/src/company2/
+frontend/src/meeting/
+frontend/src/publicTrans/
+frontend/src/sms/
+
+frontend/src/Main.java
+frontend/src/person.java
+frontend/src/test.java
